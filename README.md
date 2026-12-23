@@ -1,6 +1,8 @@
 ## Uberon · Independent study guide
 
-[Open Uberon · Heart anatomy in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#uberon-heart) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/uberon/) · [Publisher resource](https://github.com/obophenotype/uberon)
+[Explore Uberon in WebVOWL](https://webvowl.thompsonaxiomata.com/#uberon-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#uberon-heart) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/uberon/) · [Publisher resource](https://github.com/obophenotype/uberon)
+
+v2026-11-05 · 2026-11-05 · Uberon contributors. Includes 16,434 UBERON identifiers plus imported classes. [Publisher download](https://github.com/obophenotype/uberon/releases/download/v2026-11-05/uberon.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 Identify anatomical structures across species. Pair a tissue with its resident cell type while preserving their distinct identities.
 
