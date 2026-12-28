@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [obophenotype/uberon](https://github.com/obophenotype/uberon) at [`2981af0080`](https://github.com/obophenotype/uberon/commit/2981af008064488349d2deb0c4262c5184b2727c). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This personal fork follows [obophenotype/uberon](https://github.com/obophenotype/uberon) at [`ccb07bf73a`](https://github.com/obophenotype/uberon/commit/ccb07bf73a994d451e0eea9ee6b08a3a9ad5ae03). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
