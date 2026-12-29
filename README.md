@@ -14,6 +14,8 @@ For an overview of the ontology, plus usage instructions on how to
 download the compiled versions of the ontology, please visit
 [uberon.org](http://obophenotype.github.io/uberon/).
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## A note on the taxonomic scope of Uberon
 
 Uberon has a set of upper level terms that are universal. These are indicated with the [common_anatomy](http://purl.obolibrary.org/obo/uberon/core#common_anatomy) tag. However, 
