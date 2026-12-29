@@ -1,8 +1,12 @@
-## Uberon · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Uberon · Independent study guide
 
 [Explore Uberon in WebVOWL](https://webvowl.thompsonaxiomata.com/#uberon-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#uberon-heart) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/uberon/) · [Publisher resource](https://github.com/obophenotype/uberon)
 
 v2026-11-05 · 2026-11-05 · Uberon contributors. Includes 16,434 UBERON identifiers plus imported classes. [Publisher download](https://github.com/obophenotype/uberon/releases/download/v2026-11-05/uberon.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Uberon architecture: top level, reused ontologies, anatomy"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/uberon/"><img src="https://raw.githubusercontent.com/thompson-axiomata/uberon/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Uberon, 32 of its best-connected classes"></a></p>
 
