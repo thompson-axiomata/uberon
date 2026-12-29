@@ -4,6 +4,16 @@
 
 v2026-11-05 · 2026-11-05 · Uberon contributors. Includes 16,434 UBERON identifiers plus imported classes. [Publisher download](https://github.com/obophenotype/uberon/releases/download/v2026-11-05/uberon.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/uberon/"><img src="https://raw.githubusercontent.com/thompson-axiomata/uberon/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Uberon, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/uberon/) · 15,338 classes, 0 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/uberon.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/uberon> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/uberon/> |
+| **License** | [CC BY 3.0](https://obofoundry.org/ontology/uberon.html) |
+
 Identify anatomical structures across species. Pair a tissue with its resident cell type while preserving their distinct identities.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [obophenotype/uberon](https://github.com/obophenotype/uberon) at [`ccb07bf73a`](https://github.com/obophenotype/uberon/commit/ccb07bf73a994d451e0eea9ee6b08a3a9ad5ae03). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/uberon/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=uberon">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=uberon">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=uberon">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=uberon">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=uberon">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=uberon">Book a call</a></p>
 
 ---
 
